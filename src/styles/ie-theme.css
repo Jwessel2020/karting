@@ -1,0 +1,53 @@
+:root {
+  --color-navy-950: #010a1a;
+  --color-navy-900: #001635;
+  --color-navy-800: #002247;
+  --color-navy-700: #002c5c;
+  --color-blue-500: #0070d8;
+  --color-blue-400: #0093ff;
+  --color-cyan-300: #4bdde8;
+  --color-orange-400: #ff8a3c;
+  --color-lime-300: #a8f07b;
+  --color-slate-200: #c9d2e3;
+  --color-slate-100: #e5ebf6;
+  --color-white: #ffffff;
+
+  --surface-base: radial-gradient(circle at 10% 20%, rgba(0, 102, 204, 0.4), transparent 40%),
+    radial-gradient(circle at 90% 10%, rgba(0, 174, 239, 0.35), transparent 45%),
+    linear-gradient(135deg, #010a1a 0%, #001635 35%, #002c5c 100%);
+  --surface-card: rgba(2, 18, 45, 0.85);
+  --surface-card-alt: rgba(5, 33, 72, 0.8);
+  --surface-border: rgba(255, 255, 255, 0.08);
+  --surface-glow: 0 20px 35px rgba(0, 18, 56, 0.45);
+
+  --text-primary: var(--color-white);
+  --text-muted: rgba(255, 255, 255, 0.72);
+  --text-soft: rgba(255, 255, 255, 0.56);
+
+  --font-heading: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+
+  --radius-xl: 32px;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 10px;
+
+  --space-3xs: 0.35rem;
+  --space-2xs: 0.55rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4rem;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --radius-xl: 24px;
+    --radius-lg: 20px;
+    --radius-md: 14px;
+    --radius-sm: 8px;
+  }
+}
+
