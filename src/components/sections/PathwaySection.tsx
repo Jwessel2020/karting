@@ -1,5 +1,5 @@
+import { ScrollReveal } from '@/components/common/ScrollReveal'
 import { Section } from '@/components/common/Section'
-import { StatBar } from '@/components/common/StatBar'
 import { Tag } from '@/components/common/Tag'
 import { pathwaySteps } from '@/content/pathway'
 
@@ -13,40 +13,43 @@ export function PathwaySection() {
       highlight
     >
       <div className="pathway-list">
-        {pathwaySteps.map((step) => (
-          <article key={step.id} className="pathway-step">
-            <div>
-              <div className="card-meta">
-                <Tag label={step.stage} />
-                <Tag label={`${step.readiness}% ready`} />
-                {step.status ? <Tag label={step.status} /> : null}
+        {pathwaySteps.map((step, index) => (
+          <ScrollReveal key={step.id} delay={index * 0.1}>
+            <article className="pathway-step">
+              <div className="pathway-intro">
+                <div className="card-meta">
+                  <Tag label={step.stage} />
+                  <Tag label={`${step.readiness}% ready`} />
+                  {step.status ? <Tag label={step.status} /> : null}
+                </div>
+                <h3>{step.title}</h3>
+                <p>{step.description}</p>
               </div>
-              <h3>{step.title}</h3>
-              <p>{step.description}</p>
-            </div>
-            <div>
-              <StatBar label="Progression readiness" value={step.readiness} />
-            </div>
-            <div>
-              <h4>{step.focus.title}</h4>
-              <ul>
-                {step.focus.points.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <h4>{step.experience.title}</h4>
-              <ul>
-                {step.experience.points.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </div>
-          </article>
+              {step.media ? (
+                <div className="pathway-media">
+                  <img src={step.media} alt={step.title} loading="lazy" />
+                </div>
+              ) : null}
+              <div>
+                <h4>{step.focus.title}</h4>
+                <ul>
+                  {step.focus.points.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h4>{step.experience.title}</h4>
+                <ul>
+                  {step.experience.points.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            </article>
+          </ScrollReveal>
         ))}
       </div>
     </Section>
   )
 }
-

@@ -10,6 +10,7 @@ export type PathwayStep = {
   description: string
   readiness: number
   status?: string
+  media?: string
   focus: PathwayFocus
   experience: PathwayFocus
 }
@@ -20,14 +21,13 @@ export const pathwaySteps: PathwayStep[] = [
     stage: 'Phase 01',
     title: 'IE 390cc Race Series · Kartpetania',
     description:
-      'Student-run championship using identical Birel Art 390cc karts. Perfect for fundamentals, consistency, and learning how to race wheel-to-wheel with feedback every stint.',
+      'Student-run championship using Birel Art 390cc karts. Perfect for fundamentals.',
     readiness: 100,
+    media: '/media/pathway-390.jpg',
     focus: {
       title: 'Skill up on',
       points: [
         'Racecraft basics: starts, overtakes, defensive lines',
-        'Coach-led onboard reviews with GoPro and Delta timing',
-        'Physical prep & stamina for 1-hour endurance formats',
       ],
     },
     experience: {
@@ -35,7 +35,6 @@ export const pathwaySteps: PathwayStep[] = [
       points: [
         'Run timed practice + heat races every month',
         'Receive structured evaluation cards from mentors',
-        'Take part in pit-stop simulations with the mechanic crew',
       ],
     },
   },
@@ -44,49 +43,22 @@ export const pathwaySteps: PathwayStep[] = [
     stage: 'Phase 02',
     title: 'Tillotson T4 Competition · MJ Racing',
     description:
-      'Single-make 4-stroke championship with equal equipment and pro support. Members graduate here to unlock setup changes, tire strategy, and national-level racecraft.',
+      'Single-make 4-stroke series using lightweight competition chassis, with equal equipment and full pro support.',
     readiness: 50,
+    media: '/media/t4-action.jpeg',
     focus: {
       title: 'Skill up on',
       points: [
         'Chassis tuning: tire pressures, caster/camber tweaks, gearing',
-        'Pit data capture using Alfano/MyChron plus Notion debriefs',
-        'Race engineering roles: spotters, strategy, fueling windows',
+        'Race engineering roles: mechanics, spotters, coaches',
       ],
     },
     experience: {
       title: 'You will',
       points: [
-        'Access a dedicated T4 race page with MJ Racing support',
-        'Share telemetry in post-session roundtables with coaches',
-        'Test weekly to prep for Tillotson Nations Cup invitations',
-      ],
-    },
-  },
-  {
-    id: 'rotax',
-    stage: 'Phase 03',
-    title: 'Rotax Max Junior/Senior Sprints · Ángel Burgueño',
-    description:
-      'Coming soon: high-performance 2-stroke program that bridges IE talent into national championships, with limited seats plus data, coaching, and mechanical apprenticeships.',
-    readiness: 0,
-    status: 'Coming soon',
-    focus: {
-      title: 'Skill up on',
-      points: [
-        'Advanced data overlays, throttle/brake trace correlation',
-        'Engine maintenance workflows alongside race mechanics',
-        'Pro-level coaching mindset: mental models, debrief discipline',
-      ],
-    },
-    experience: {
-      title: 'You will',
-      points: [
-        'Train at Ángel Burgueño with Rotax race teams',
-        'Shadow coaches to learn briefing structures',
-        'Represent IE at Rotax Max Challenge + endurance invitations',
+        'Race and test frequently in the official Tillotson T4 Series Spain',
+        'Build pace, consistency, and results to target Tillotson Nations Cup invitations',
       ],
     },
   },
 ]
-

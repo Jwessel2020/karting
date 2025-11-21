@@ -3,18 +3,34 @@ type ActivityTrack = {
   subtitle: string
   tag: string
   highlights: string[]
+  resources?: {
+    label: string
+    url: string
+    thumbnail: string
+  }[]
 }
 
 export const activityTracks: ActivityTrack[] = [
   {
     title: 'Championships & Races',
-    subtitle: 'Kartpetania · Tillotson T4 · Rotax Max',
+    subtitle: 'Kartpetania · Tillotson T4',
     tag: 'Competition',
     highlights: [
       'IE 390cc Race Series: semi-competitive sprint + endurance ladder every month.',
       'Tillotson T4 single-make rounds with MJ Racing parity checks.',
-      'Rotax Max Junior/Senior sprint weekends for high-performance immersion.',
       'Endurance blocks (1h · 3h · 12h · 24h) to drill teamwork and pit execution.',
+    ],
+    resources: [
+      {
+        label: 'Watch a 390cc Birel race',
+        url: 'https://www.youtube.com/watch?v=qc_an9oGfTA&t',
+        thumbnail: 'https://img.youtube.com/vi/qc_an9oGfTA/maxresdefault.jpg',
+      },
+      {
+        label: 'Tillotson Nations Cup 2025 highlights',
+        url: 'https://www.youtube.com/watch?v=4exsdfdm3cc',
+        thumbnail: 'https://img.youtube.com/vi/4exsdfdm3cc/maxresdefault.jpg',
+      },
     ],
   },
   {
@@ -24,7 +40,7 @@ export const activityTracks: ActivityTrack[] = [
     highlights: [
       'Structured sessions for every level with pro coaches and peer mentors.',
       'GoPro + telemetry breakdowns after each stint to set next-step goals.',
-      'Rotax and T4 test days for drivers transitioning into national karting.',
+      'Dedicated T4 test days for drivers transitioning into competition karting.',
       'Weekly “open track” slots to focus on fundamentals or wet-weather craft.',
     ],
   },
